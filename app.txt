@@ -1,5 +1,14 @@
 line 1
 line 2 changed
-line 3
-line 4
+line 3 modified for check 4
 line 5
+added block line 1
+added block line 2
+added block line 3
+added block line 4
+added block line 5
+added block line 6
+added block line 7
+added block line 8
+added block line 9
+added block line 10
